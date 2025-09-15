@@ -1,0 +1,32 @@
+[
+  {
+    "code": "1D40",
+    "display": "Fever, unspecified",
+    "system": "http://id.who.int/icd/release/11/mms",
+    "definition": "Body temperature elevated above normal"
+  },
+  {
+    "code": "DA90",
+    "display": "Headache",
+    "system": "http://id.who.int/icd/release/11/mms",
+    "definition": "Pain located in the head or upper neck"
+  },
+  {
+    "code": "MD90",
+    "display": "Cough",
+    "system": "http://id.who.int/icd/release/11/mms",
+    "definition": "Sudden expulsion of air from the lungs"
+  },
+  {
+    "code": "KB90",
+    "display": "Abdominal pain",
+    "system": "http://id.who.int/icd/release/11/mms",
+    "definition": "Pain in the stomach area"
+  },
+  {
+    "code": "ME84",
+    "display": "Dyspnoea",
+    "system": "http://id.who.int/icd/release/11/mms",
+    "definition": "Difficult or labored breathing"
+  }
+]
